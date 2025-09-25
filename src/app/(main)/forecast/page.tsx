@@ -1,11 +1,5 @@
-import ForecastClient from './forecast-client';
-import { forecastGroundwaterAvailability, explainGroundwaterForecast } from '@/ai/flows/index';
+import ForecastClient from "./forecast-client";
 
 export default function ForecastPage() {
-  return (
-    <ForecastClient 
-      forecastAction={forecastGroundwaterAvailability}
-      explainAction={explainGroundwaterForecast}
-    />
-  );
+  return <ForecastClient />;
 }
