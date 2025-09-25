@@ -1,0 +1,101 @@
+{
+  "groundwater_forecast": {
+    "features": [
+      "gwl_lag1",
+      "rain_lag1",
+      "temp_lag1",
+      "rain_7d",
+      "temp_7d",
+      "pumping_rate"
+    ],
+    "r2_score": 0.7054909251016062,
+    "classification_report": null
+  },
+  "recharge_classifier": {
+    "features": [
+      "gwl_lag1",
+      "rain_lag1",
+      "temp_lag1",
+      "pumping_rate"
+    ],
+    "r2_score": null,
+    "classification_report": {
+      "0": {
+        "precision": 0.6745810055865922,
+        "recall": 0.6589358799454298,
+        "f1-score": 0.6666666666666666,
+        "support": 733.0
+      },
+      "1": {
+        "precision": 0.6639784946236559,
+        "recall": 0.6795048143053645,
+        "f1-score": 0.671651937457512,
+        "support": 727.0
+      },
+      "accuracy": 0.6691780821917809,
+      "macro avg": {
+        "precision": 0.669279750105124,
+        "recall": 0.6692203471253971,
+        "f1-score": 0.6691593020620893,
+        "support": 1460.0
+      },
+      "weighted avg": {
+        "precision": 0.6693015360865547,
+        "recall": 0.6691780821917809,
+        "f1-score": 0.6691490583549848,
+        "support": 1460.0
+      }
+    }
+  },
+  "critical_risk": {
+    "features": [
+      "gwl_lag1",
+      "rain_lag1",
+      "temp_lag1",
+      "pumping_rate"
+    ],
+    "r2_score": null,
+    "classification_report": {
+      "0": {
+        "precision": 0.9986301369863013,
+        "recall": 1.0,
+        "f1-score": 0.9993145990404386,
+        "support": 1458.0
+      },
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2.0
+      },
+      "accuracy": 0.9986301369863013,
+      "macro avg": {
+        "precision": 0.49931506849315066,
+        "recall": 0.5,
+        "f1-score": 0.4996572995202193,
+        "support": 1460.0
+      },
+      "weighted avg": {
+        "precision": 0.9972621504972791,
+        "recall": 0.9986301369863013,
+        "f1-score": 0.9979456749321641,
+        "support": 1460.0
+      }
+    }
+  },
+  "rainfall_impact": {
+    "features": [
+      "rain_lag1",
+      "rain_7d"
+    ],
+    "r2_score": -0.0017663729577592768,
+    "classification_report": null
+  },
+  "pumping_impact": {
+    "features": [
+      "pumping_rate"
+    ],
+    "r2_score": -0.44304986083975595,
+    "classification_report": null
+  }
+}
